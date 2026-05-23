@@ -10,7 +10,7 @@ Would love to know if others feel the same, or see it differently.
 
 ## Problem Statement
 
-I am working on a project that has a use case which requires AI to analyze a certain document and give an opinion and do some action as required. Umm, in the current world, if we do not have AI as part of any solution, it is looked at with raised eyebrows, and people will ask why not use AI for this.
+I am working on a project that has a use case which requires AI to analyze a certain document and give an opinion and do some action as required. Well, In the current world, if we do not have AI as part of any solution, it is looked at with raised eyebrows, and people will ask why not use AI for this.
 
 Coming back to my use case, today most of us use ChatGPT or Gemini or Claude etc. to upload a document and get feedback or an opinion.
 
@@ -18,7 +18,7 @@ If I have to do the same using a program, I will have to use an API and write co
 
 But what if I want to do more than that, like I want to analyze, make sure I am getting the analysis as per certain guardrails, just not some random analysis from the AI and validate it too, and then I want to take some action based on the analysis, like send an email or create a calendar event or do some other task. On top of this, throw in security, privacy, and other concerns as well.
 
-So here is my understanding about what is AI, LLM , Agentic AI in parallel to human. Not a formal definition, just my perspective as a learner.
+So here is my understanding about what is AI, LLM , Agentic AI in parallel to han. Not a formal definition, just my perspective as a learner.
 
 ## What Is AI
 
@@ -32,7 +32,7 @@ The child then takes these learnings to new situations like climbing stairs, slo
 
 That loop and observe, recognise patterns, reinforce what works, apply to new situations, is probably how intelligence grows over a period of time rather than in one instant. And we keep growing.
 
-AI probably works the same way I believe. As we know, an AI system is fed enormous amounts of human generated data in the form of text, voice, images, audio, video. It finds patterns. It generates an output. Then a human responds, not by writing rules or explaining theory, but simply by saying yes, that is good or no, that is not quite right.
+AI probably works the same way I believe. As we know, an AI system is fed enormous amounts of han generated data in the form of text, voice, images, audio, video. It finds patterns. It generates an output. Then a human responds, not by writing rules or explaining theory, but simply by saying yes, that is good or no, that is not quite right.
 
 The humans are probably saying..this is good, ooh no, this is bad.. and this loop, repeated not thousands but millions of times, is probably what I believe is Reinforcement Learning from Human Feedback, or RLHF, fondly known as. The human is not the instructor. The human is probably the encouraging parent here, responsive, and guiding through feedback rather than through rules. Over time, the system learns to produce responses that are accurate, helpful, and reliable.
 
