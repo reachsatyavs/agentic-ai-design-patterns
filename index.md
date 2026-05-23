@@ -8,7 +8,7 @@ What follows is purely my personal perception, my attempt to draw that parallel 
 
 Would love to know if others feel the same, or see it differently.
 
-## Problem Statement
+## Usecase I am working
 
 I am working on a project that has a use case which requires AI to analyze a certain document and give an opinion and do some action as required. Well, In the current world, if we do not have AI as part of any solution, it is looked at with raised eyebrows, and people will ask why not use AI for this.
 
@@ -18,7 +18,7 @@ If I have to do the same using a program, I will have to use an API and write co
 
 But what if I want to do more than that, like I want to analyze, make sure I am getting the analysis as per certain guardrails, just not some random analysis from the AI and validate it too, and then I want to take some action based on the analysis, like send an email or create a calendar event or do some other task. On top of this, throw in security, privacy, and other concerns as well.
 
-So here is my understanding about what is AI, LLM , Agentic AI in parallel to han. Not a formal definition, just my perspective as a learner.
+So here is my understanding about what is AI, LLM , Agentic AI in parallel to human. Not a formal definition, just my perspective as a learner.
 
 ## What Is AI
 
